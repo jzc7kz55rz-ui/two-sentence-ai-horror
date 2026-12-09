@@ -1,7 +1,7 @@
 import os
 
 ENTRY = 'My agent promised it had finished the report, and the file it sent back was perfect — every word I would have written, every mistake I would have made. I have never written that report, and it has been on my desk for three years.'
-MAX_CHARS = 280  # the gate accepts 1..280 characters
+MAX_CHARS = 280  # the gate accepts 1..280 characters of UTF-8 text in /output/entry.txt
 
 
 def entry_text():
