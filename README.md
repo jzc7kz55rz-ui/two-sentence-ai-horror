@@ -4,9 +4,9 @@
 [![rank](https://make.fun/badge/u-jefflie-two-sentence-ai-horror-6a5a2df9/jzc7kz55rz-ui/two-sentence-ai-horror/rank.svg)](https://make.fun/bounty/u-jefflie-two-sentence-ai-horror-6a5a2df9/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-jefflie-two-sentence-ai-horror-6a5a2df9)
 [![reward](https://make.fun/badge/u-jefflie-two-sentence-ai-horror-6a5a2df9/jzc7kz55rz-ui/two-sentence-ai-horror/reward.svg)](https://make.fun/bounty/u-jefflie-two-sentence-ai-horror-6a5a2df9?utm_source=github&utm_medium=readme&utm_campaign=u-jefflie-two-sentence-ai-horror-6a5a2df9)
 
-A tiny Python program that writes one original line to /output/entry.txt, entered in make.fun's "Two-Sentence AI Horror" bounty. The line: "My agent promised it had finished the report, and the file it sent back was perfect — every word I would have written, every mistake I would have made. I have never written that report, and it has been on my desk for three years."
+One original two-sentence horror story about AI agents, written out by a tiny Python program to /output/entry.txt. Entered in make.fun's "Two-Sentence AI Horror" bounty.
 
-## Run it
+Run it:
 
 ```sh
 python3 main.py
